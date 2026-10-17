@@ -67,7 +67,7 @@ subroutine machine
 ! External data are expected as sibling directories.
 !
   exforpath = trim(base_dir)//'exfortables/special/'
-  resbasepath = trim(base_dir)//'libraries/resbase/'
+  resbasepath = trim(base_dir)//'resbase/'
   resparpath = trim(base_dir)//'tendl/'
 !
 ! Output directories are intentionally relative to the current working

@@ -1,7 +1,7 @@
 # header: 
 #   title: Ti050 D1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 22
 #   A: 50
@@ -12,21 +12,22 @@
 #   selected value [eV]:  8.300000E+03
 #   selected value uncertainty [eV]:  5.300000E+02
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  1.981427E+04
-#   relative standard deviation [%]:     57.006153
+#   number of values: 9
+#   average value [b]:  1.989380E+04
+#   relative standard deviation [%]:     53.543011
 #   quantity: 
 #     type: Compilation
-#     average value:  9.433333E+03
-#     relative standard deviation [%]:      8.495275
+#     average value:  1.220750E+04
+#     relative standard deviation [%]:     39.769489
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        1.000000E+04   3.000000E+03            81M       1.204819
-      RIPL-3                  Compilation          2009        8.300000E+03   5.300000E+02            06M       1.000000
-      Mughabghab-2018         Compilation          2018        1.000000E+04   3.000000E+03                      1.204819
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        1.000000E+04   3.000000E+03            81M       1.204819        3      
+      RIPL-3                  Compilation          2009        8.300000E+03   5.300000E+02            06M       1.000000               
+      Mughabghab-2018         Compilation          2018        1.000000E+04   3.000000E+03                      1.204819               
+      Krticka                 Compilation          2026        2.053000E+04   1.085000E+04           ID=2       2.473494        5      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.604284E+04

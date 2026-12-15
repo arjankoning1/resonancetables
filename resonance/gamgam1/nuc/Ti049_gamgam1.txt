@@ -1,7 +1,7 @@
 # header: 
 #   title: Ti049 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 22
 #   A: 49
@@ -9,23 +9,24 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  4.000000E-01
-#   selected value uncertainty [eV]:  1.200000E-01
-#   selected value source: RIPL-2
-#   number of values: 7
-#   average value [b]:  6.137500E-01
-#   relative standard deviation [%]:     30.323189
+#   selected value [eV]:  7.770000E-01
+#   selected value uncertainty [eV]:  8.200000E-02
+#   selected value source: Krticka
+#   number of values: 8
+#   average value [b]:  6.341562E-01
+#   relative standard deviation [%]:     28.741873
 #   quantity: 
 #     type: Compilation
-#     average value:  4.250000E-01
-#     relative standard deviation [%]:      5.882350
+#     average value:  5.423334E-01
+#     relative standard deviation [%]:     30.827019
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        4.000000E-01   1.200000E-01            81M       1.000000
-      Mughabghab-2018         Compilation          2018        4.500000E-01   2.800000E-01                      1.125000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        4.000000E-01   1.200000E-01            81M       0.514800       35      
+      Mughabghab-2018         Compilation          2018        4.500000E-01   2.800000E-01                      0.579151               
+      Krticka                 Compilation          2026        7.770000E-01   8.200000E-02           ID=5       1.000000       32      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  6.892500E-01
@@ -35,8 +36,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      cendl3.2                NDL                  2019        3.557140E-01   0.000000E+00                      0.889285
-      jendl5.0                NDL                  2021        7.945450E-01   0.000000E+00                      1.986362
-      endfb8.1                NDL                  2024        7.945450E-01   0.000000E+00                      1.986362
-      tendl.2025              NDL                  2025        7.353570E-01   0.000000E+00                      1.838392
-      jeff4.0                 NDL                  2025        7.660890E-01   0.000000E+00                      1.915223
+      cendl3.2                NDL                  2019        3.557140E-01   0.000000E+00                      0.457804
+      jendl5.0                NDL                  2021        7.945450E-01   0.000000E+00                      1.022580
+      endfb8.1                NDL                  2024        7.945450E-01   0.000000E+00                      1.022580
+      tendl.2025              NDL                  2025        7.353570E-01   0.000000E+00                      0.946405
+      jeff4.0                 NDL                  2025        7.660890E-01   0.000000E+00                      0.985958

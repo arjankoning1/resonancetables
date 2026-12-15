@@ -1,7 +1,7 @@
 # header: 
 #   title: Eu155 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 63
 #   A: 155
@@ -12,20 +12,21 @@
 #   selected value [*e-4]:  1.900000E+00
 #   selected value uncertainty [*e-4]:  9.000000E-01
 #   selected value source: RIPL-3
-#   number of values: 7
-#   average value [b]:  4.340883E+00
-#   relative standard deviation [%]:     74.952255
+#   number of values: 8
+#   average value [b]:  4.235773E+00
+#   relative standard deviation [%]:     72.150551
 #   quantity: 
 #     type: Compilation
-#     average value:  1.900000E+00
-#     relative standard deviation [%]:      0.000000
+#     average value:  2.433333E+00
+#     relative standard deviation [%]:     30.996464
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        1.900000E+00   5.000000E-01            97I       1.000000
-      RIPL-3                  Compilation          2009        1.900000E+00   9.000000E-01            97I       1.000000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        1.900000E+00   5.000000E-01            97I       1.000000        7      
+      RIPL-3                  Compilation          2009        1.900000E+00   9.000000E-01            97I       1.000000               
+      Krticka                 Compilation          2026        3.500000E+00   1.800000E+00    Recommended       1.842105        4      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  5.317236E+00

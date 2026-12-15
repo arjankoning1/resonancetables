@@ -1,7 +1,7 @@
 # header: 
 #   title: Lu173 D0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 71
 #   A: 173
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: D0
 #   parameters: 
-#   selected value [eV]:  1.160000E+00
-#   selected value uncertainty [eV]:  2.900000E-01
-#   selected value source: Mughabghab-2018
-#   number of values: 5
-#   average value [b]:  1.758810E+00
-#   relative standard deviation [%]:     28.085667
+#   selected value [eV]:  1.067000E+00
+#   selected value uncertainty [eV]:  1.117000E-01
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  1.643508E+00
+#   relative standard deviation [%]:     31.605326
 #   quantity: 
 #     type: Compilation
-#     average value:  1.160000E+00
-#     relative standard deviation [%]:      0.000000
+#     average value:  1.113500E+00
+#     relative standard deviation [%]:      4.176019
 #   datablock: 
 #     columns: 9
-#     entries: 1
+#     entries: 2
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
 ##      []             []             []             []            [eV]           [eV]            []             []             []
-      Mughabghab-2018         Compilation          2018        1.160000E+00   2.900000E-01                      1.000000               
+      Mughabghab-2018         Compilation          2018        1.160000E+00   2.900000E-01                      1.087160               
+      Krticka                 Compilation          2026        1.067000E+00   1.117000E-01           ID=2       1.000000       31      
 #   quantity: 
 #     type: EXFOR
 #     average value:  1.150000E+00
@@ -34,7 +35,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio          E-min          E-max       Momentum L       Spin J         Parity
 ##      []             []             []             []            [eV]           [eV]            []             []            [MeV]          [MeV]           []             []             []
-      A.Ebran                 EXFOR                2019        1.150000E+00   3.300000E-01      14410-003       0.991379   1.000000E-07   2.000000E+01       0.0                                   
+      A.Ebran                 EXFOR                2019        1.150000E+00   3.300000E-01      14410-003       1.077788   1.000000E-07   2.000000E+01       0.0                                   
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.161350E+00
@@ -44,6 +45,6 @@
 #     entries: 3
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        2.217390E+00   0.000000E+00                      1.911543
-      tendl.2025              NDL                  2025        2.133330E+00   0.000000E+00                      1.839078
-      jeff4.0                 NDL                  2025        2.133330E+00   0.000000E+00                      1.839078
+      jendl5.0                NDL                  2021        2.217390E+00   0.000000E+00                      2.078154
+      tendl.2025              NDL                  2025        2.133330E+00   0.000000E+00                      1.999372
+      jeff4.0                 NDL                  2025        2.133330E+00   0.000000E+00                      1.999372

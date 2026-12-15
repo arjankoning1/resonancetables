@@ -1,7 +1,7 @@
 # header: 
 #   title: Te130 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 52
 #   A: 130
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  6.970000E-02
-#   selected value uncertainty [eV]:  1.250000E-02
-#   selected value source: Mughabghab-2018
-#   number of values: 6
-#   average value [b]:  8.011524E-02
-#   relative standard deviation [%]:     14.367591
+#   selected value [eV]:  5.750000E-02
+#   selected value uncertainty [eV]:  8.600000E-03
+#   selected value source: Krticka
+#   number of values: 7
+#   average value [b]:  7.688449E-02
+#   relative standard deviation [%]:     17.264572
 #   quantity: 
 #     type: Compilation
-#     average value:  6.970000E-02
-#     relative standard deviation [%]:      0.000000
+#     average value:  6.360000E-02
+#     relative standard deviation [%]:      9.591195
 #   datablock: 
-#     columns: 8
-#     entries: 1
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      Mughabghab-2018         Compilation          2018        6.970000E-02   1.250000E-02                      1.000000
+#     columns: 9
+#     entries: 2
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Mughabghab-2018         Compilation          2018        6.970000E-02   1.250000E-02                      1.212174               
+      Krticka                 Compilation          2026        5.750000E-02   8.600000E-03           ID=2       1.000000        2      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  8.219828E-02
@@ -34,8 +35,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      cendl3.2                NDL                  2019        8.040000E-02   0.000000E+00                      1.153515
-      jendl5.0                NDL                  2021        1.042780E-01   0.000000E+00                      1.496097
-      endfb8.1                NDL                  2024        8.040000E-02   0.000000E+00                      1.153515
-      tendl.2025              NDL                  2025        7.295670E-02   0.000000E+00                      1.046725
-      jeff4.0                 NDL                  2025        7.295670E-02   0.000000E+00                      1.046725
+      cendl3.2                NDL                  2019        8.040000E-02   0.000000E+00                      1.398261
+      jendl5.0                NDL                  2021        1.042780E-01   0.000000E+00                      1.813530
+      endfb8.1                NDL                  2024        8.040000E-02   0.000000E+00                      1.398261
+      tendl.2025              NDL                  2025        7.295670E-02   0.000000E+00                      1.268812
+      jeff4.0                 NDL                  2025        7.295670E-02   0.000000E+00                      1.268812

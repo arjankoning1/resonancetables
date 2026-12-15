@@ -1,7 +1,7 @@
 # header: 
 #   title: Zr091 D1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 40
 #   A: 91
@@ -12,21 +12,22 @@
 #   selected value [eV]:  2.500000E+02
 #   selected value uncertainty [eV]:  3.000000E+01
 #   selected value source: RIPL-3
-#   number of values: 11
-#   average value [b]:  2.992765E+02
-#   relative standard deviation [%]:     32.477936
+#   number of values: 12
+#   average value [b]:  2.962618E+02
+#   relative standard deviation [%]:     31.592461
 #   quantity: 
 #     type: Compilation
-#     average value:  2.710000E+02
-#     relative standard deviation [%]:     12.828739
+#     average value:  2.690250E+02
+#     relative standard deviation [%]:     11.263580
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        3.200000E+02   5.000000E+01            96I       1.280000
-      RIPL-3                  Compilation          2009        2.500000E+02   3.000000E+01            07I       1.000000
-      Mughabghab-2018         Compilation          2018        2.430000E+02   1.400000E+01                      0.972000
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        3.200000E+02   5.000000E+01            96I       1.280000       30      
+      RIPL-3                  Compilation          2009        2.500000E+02   3.000000E+01            07I       1.000000               
+      Mughabghab-2018         Compilation          2018        2.430000E+02   1.400000E+01                      0.972000               
+      Krticka                 Compilation          2026        2.631000E+02   1.020000E+02           ID=1       1.052400       75      
 #   quantity: 
 #     type: EXFOR
 #     average value:  3.860000E+02

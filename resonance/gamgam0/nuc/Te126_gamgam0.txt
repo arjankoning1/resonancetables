@@ -1,7 +1,7 @@
 # header: 
 #   title: Te126 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 52
 #   A: 126
@@ -12,21 +12,22 @@
 #   selected value [eV]:  5.300000E-02
 #   selected value uncertainty [eV]:  1.500000E-02
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  7.203023E-02
-#   relative standard deviation [%]:     44.111660
+#   number of values: 9
+#   average value [b]:  7.018243E-02
+#   relative standard deviation [%]:     43.328587
 #   quantity: 
 #     type: Compilation
-#     average value:  8.500000E-02
-#     relative standard deviation [%]:     53.240982
+#     average value:  7.760000E-02
+#     relative standard deviation [%]:     53.137177
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        1.490000E-01   4.500000E-02            96I       2.811321
-      RIPL-3                  Compilation          2009        5.300000E-02   1.500000E-02            06M       1.000000
-      Mughabghab-2018         Compilation          2018        5.300000E-02   1.500000E-02                      1.000000
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        1.490000E-01   4.500000E-02            96I       2.811321       15      
+      RIPL-3                  Compilation          2009        5.300000E-02   1.500000E-02            06M       1.000000               
+      Mughabghab-2018         Compilation          2018        5.300000E-02   1.500000E-02                      1.000000               
+      Krticka                 Compilation          2026        5.540000E-02   5.000000E-03           ID=2       1.045283       14      
 #   quantity: 
 #     type: EXFOR
 #     average value:  7.000000E-02

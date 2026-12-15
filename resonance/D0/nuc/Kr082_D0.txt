@@ -1,7 +1,7 @@
 # header: 
 #   title: Kr082 D0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 36
 #   A: 82
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: D0
 #   parameters: 
-#   selected value [eV]:  1.240000E+03
-#   selected value uncertainty [eV]:  1.000000E+02
-#   selected value source: Mughabghab-2018
-#   number of values: 3
-#   average value [b]:  9.641037E+02
-#   relative standard deviation [%]:     20.236267
+#   selected value [eV]:  4.714000E+02
+#   selected value uncertainty [eV]:  1.164000E+02
+#   selected value source: Krticka
+#   number of values: 4
+#   average value [b]:  8.409277E+02
+#   relative standard deviation [%]:     32.362827
 #   quantity: 
 #     type: Compilation
-#     average value:  1.240000E+03
-#     relative standard deviation [%]:      0.000000
+#     average value:  8.557000E+02
+#     relative standard deviation [%]:     44.910599
 #   datablock: 
 #     columns: 9
-#     entries: 1
+#     entries: 2
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
 ##      []             []             []             []            [eV]           [eV]            []             []             []
-      Mughabghab-2018         Compilation          2018        1.240000E+03   1.000000E+02                      1.000000               
+      Mughabghab-2018         Compilation          2018        1.240000E+03   1.000000E+02                      2.630462               
+      Krticka                 Compilation          2026        4.714000E+02   1.164000E+02           ID=2       1.000000        4      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  8.261555E+02
@@ -34,5 +35,5 @@
 #     entries: 2
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      tendl.2025              NDL                  2025        8.286270E+02   0.000000E+00                      0.668248
-      jeff4.0                 NDL                  2025        8.236840E+02   0.000000E+00                      0.664261
+      tendl.2025              NDL                  2025        8.286270E+02   0.000000E+00                      1.757800
+      jeff4.0                 NDL                  2025        8.236840E+02   0.000000E+00                      1.747314

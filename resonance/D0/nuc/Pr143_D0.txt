@@ -1,7 +1,7 @@
 # header: 
 #   title: Pr143 D0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 59
 #   A: 143
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: D0
 #   parameters: 
-#   selected value [eV]:  7.900000E+01
-#   selected value uncertainty [eV]:  3.200000E+01
-#   selected value source: Mughabghab-2018
-#   number of values: 5
-#   average value [b]:  7.124872E+01
-#   relative standard deviation [%]:     52.465328
+#   selected value [eV]:  7.451000E-01
+#   selected value uncertainty [eV]:  8.448000E-02
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  5.949811E+01
+#   relative standard deviation [%]:     72.384956
 #   quantity: 
 #     type: Compilation
-#     average value:  7.900000E+01
-#     relative standard deviation [%]:      0.000000
+#     average value:  3.987255E+01
+#     relative standard deviation [%]:     98.131287
 #   datablock: 
 #     columns: 9
-#     entries: 1
+#     entries: 2
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
 ##      []             []             []             []            [eV]           [eV]            []             []             []
-      Mughabghab-2018         Compilation          2018        7.900000E+01   3.200000E+01                      1.000000               
+      Mughabghab-2018         Compilation          2018        7.900000E+01   3.200000E+01                    106.026031               
+      Krticka                 Compilation          2026        7.451000E-01   8.448000E-02           ID=2       1.000000        3      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  6.931090E+01
@@ -34,7 +35,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        1.250000E+02   0.000000E+00                      1.582278
-      endfb8.1                NDL                  2024        9.375000E+01   0.000000E+00                      1.186709
-      tendl.2025              NDL                  2025        3.041670E+01   0.000000E+00                      0.385022
-      jeff4.0                 NDL                  2025        2.807690E+01   0.000000E+00                      0.355404
+      jendl5.0                NDL                  2021        1.250000E+02   0.000000E+00                    167.762711
+      endfb8.1                NDL                  2024        9.375000E+01   0.000000E+00                    125.822037
+      tendl.2025              NDL                  2025        3.041670E+01   0.000000E+00                     40.822304
+      jeff4.0                 NDL                  2025        2.807690E+01   0.000000E+00                     37.682056

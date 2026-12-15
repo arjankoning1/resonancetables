@@ -1,7 +1,7 @@
 # header: 
 #   title: W184 S1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 74
 #   A: 184
@@ -9,23 +9,24 @@
 # reaction: 
 #   type: S1
 #   parameters: 
-#   selected value [*e-4]:  5.800000E-01
-#   selected value uncertainty [*e-4]:  7.000000E-02
-#   selected value source: RIPL-2
-#   number of values: 6
-#   average value [b]:  4.969472E-01
-#   relative standard deviation [%]:     56.193748
+#   selected value [*e-4]:  2.560000E+00
+#   selected value uncertainty [*e-4]:  9.800000E-01
+#   selected value source: Krticka
+#   number of values: 7
+#   average value [b]:  7.916690E-01
+#   relative standard deviation [%]:     96.860771
 #   quantity: 
 #     type: Compilation
-#     average value:  6.500000E-01
-#     relative standard deviation [%]:     10.769235
+#     average value:  1.286667E+00
+#     relative standard deviation [%]:     70.118774
 #   datablock: 
 #     columns: 8
-#     entries: 2
+#     entries: 3
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        5.800000E-01   7.000000E-02            72C       1.000000
-      Mughabghab-2018         Compilation          2018        7.200000E-01   7.000000E-02                      1.241379
+      RIPL-2                  Compilation          2000        5.800000E-01   7.000000E-02            72C       0.226562
+      Mughabghab-2018         Compilation          2018        7.200000E-01   7.000000E-02                      0.281250
+      Krticka                 Compilation          2026        2.560000E+00   9.800000E-01           ID=1       1.000000
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  4.204208E-01
@@ -35,7 +36,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      jendl5.0                NDL                  2021        9.406720E-01   0.000000E+00                      1.621848
-      endfb8.1                NDL                  2024        1.800000E-01   0.000000E+00                      0.310345
-      tendl.2025              NDL                  2025        3.810110E-01   0.000000E+00                      0.656916
-      jeff4.0                 NDL                  2025        1.800000E-01   0.000000E+00                      0.310345
+      jendl5.0                NDL                  2021        9.406720E-01   0.000000E+00                      0.367450
+      endfb8.1                NDL                  2024        1.800000E-01   0.000000E+00                      0.070313
+      tendl.2025              NDL                  2025        3.810110E-01   0.000000E+00                      0.148832
+      jeff4.0                 NDL                  2025        1.800000E-01   0.000000E+00                      0.070313

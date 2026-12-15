@@ -1,7 +1,7 @@
 # header: 
 #   title: Pb204 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 82
 #   A: 204
@@ -12,21 +12,22 @@
 #   selected value [*e-4]:  1.200000E+00
 #   selected value uncertainty [*e-4]:  2.000000E-01
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  9.682131E-01
-#   relative standard deviation [%]:     18.308275
+#   number of values: 9
+#   average value [b]:  9.617450E-01
+#   relative standard deviation [%]:     17.481098
 #   quantity: 
 #     type: Compilation
-#     average value:  1.190000E+00
-#     relative standard deviation [%]:      5.862309
+#     average value:  1.120000E+00
+#     relative standard deviation [%]:     12.094836
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        1.100000E+00   2.000000E-01            97I       0.916667
-      RIPL-3                  Compilation          2009        1.200000E+00   2.000000E-01            05I       1.000000
-      Mughabghab-2018         Compilation          2018        1.270000E+00   1.600000E-01                      1.058333
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        1.100000E+00   2.000000E-01            97I       0.916667       29      
+      RIPL-3                  Compilation          2009        1.200000E+00   2.000000E-01            05I       1.000000               
+      Mughabghab-2018         Compilation          2018        1.270000E+00   1.600000E-01                      1.058333               
+      Krticka                 Compilation          2026        9.100000E-01   1.900000E-01    Recommended       0.758333       16      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  8.351408E-01

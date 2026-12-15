@@ -1,7 +1,7 @@
 # header: 
 #   title: Tm171 D0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 69
 #   A: 171
@@ -9,12 +9,22 @@
 # reaction: 
 #   type: D0
 #   parameters: 
-#   selected value [eV]:  1.500000E+01
-#   selected value uncertainty [eV]:  4.000000E+00
-#   selected value source: C.Guerrero
-#   number of values: 5
-#   average value [b]:  2.056773E+01
-#   relative standard deviation [%]:     41.687496
+#   selected value [eV]:  1.376000E+01
+#   selected value uncertainty [eV]:  2.631000E+00
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  1.943311E+01
+#   relative standard deviation [%]:     42.340282
+#   quantity: 
+#     type: Compilation
+#     average value:  1.376000E+01
+#     relative standard deviation [%]:      0.000000
+#   datablock: 
+#     columns: 9
+#     entries: 1
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Krticka                 Compilation          2026        1.376000E+01   2.631000E+00           ID=2       1.000000       15      
 #   quantity: 
 #     type: EXFOR
 #     average value:  1.500000E+01
@@ -24,7 +34,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio          E-min          E-max       Momentum L       Spin J         Parity
 ##      []             []             []             []            [eV]           [eV]            []             []            [MeV]          [MeV]           []             []             []
-      C.Guerrero              EXFOR                2020        1.500000E+01   4.000000E+00      23460-004       1.000000                  0.000000E+00       0.0                                   
+      C.Guerrero              EXFOR                2020        1.500000E+01   4.000000E+00      23460-004       1.090116                  0.000000E+00       0.0                                   
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.195967E+01
@@ -34,7 +44,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        2.703700E+01   0.000000E+00                      1.802467
-      endfb8.1                NDL                  2024        6.256270E+00   0.000000E+00                      0.417085
-      tendl.2025              NDL                  2025        2.727270E+01   0.000000E+00                      1.818180
-      jeff4.0                 NDL                  2025        2.727270E+01   0.000000E+00                      1.818180
+      jendl5.0                NDL                  2021        2.703700E+01   0.000000E+00                      1.964898
+      endfb8.1                NDL                  2024        6.256270E+00   0.000000E+00                      0.454671
+      tendl.2025              NDL                  2025        2.727270E+01   0.000000E+00                      1.982028
+      jeff4.0                 NDL                  2025        2.727270E+01   0.000000E+00                      1.982028

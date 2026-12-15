@@ -1,7 +1,7 @@
 # header: 
 #   title: Gd160 S1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 64
 #   A: 160
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: S1
 #   parameters: 
-#   selected value [*e-4]:  8.000000E-01
-#   selected value uncertainty [*e-4]:  2.000000E-01
-#   selected value source: Mughabghab-2018
-#   number of values: 6
-#   average value [b]:  4.602995E+01
-#   relative standard deviation [%]:    139.979553
+#   selected value [*e-4]:  7.800000E-01
+#   selected value uncertainty [*e-4]:  2.900000E-01
+#   selected value source: Krticka
+#   number of values: 7
+#   average value [b]:  3.956567E+01
+#   relative standard deviation [%]:    155.990433
 #   quantity: 
 #     type: Compilation
-#     average value:  8.000000E-01
-#     relative standard deviation [%]:      0.000000
+#     average value:  7.900000E-01
+#     relative standard deviation [%]:      1.265825
 #   datablock: 
 #     columns: 8
-#     entries: 1
+#     entries: 2
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      Mughabghab-2018         Compilation          2018        8.000000E-01   2.000000E-01                      1.000000
+      Mughabghab-2018         Compilation          2018        8.000000E-01   2.000000E-01                      1.025641
+      Krticka                 Compilation          2026        7.800000E-01   2.900000E-01           ID=1       1.000000
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  5.507594E+01
@@ -34,8 +35,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      cendl3.2                NDL                  2019        1.371510E+02   0.000000E+00                    171.438751
-      jendl5.0                NDL                  2021        1.371510E+02   0.000000E+00                    171.438751
-      endfb8.1                NDL                  2024        4.010410E-01   0.000000E+00                      0.501301
-      tendl.2025              NDL                  2025        4.273790E-01   0.000000E+00                      0.534224
-      jeff4.0                 NDL                  2025        2.492830E-01   0.000000E+00                      0.311604
+      cendl3.2                NDL                  2019        1.371510E+02   0.000000E+00                    175.834625
+      jendl5.0                NDL                  2021        1.371510E+02   0.000000E+00                    175.834625
+      endfb8.1                NDL                  2024        4.010410E-01   0.000000E+00                      0.514155
+      tendl.2025              NDL                  2025        4.273790E-01   0.000000E+00                      0.547922
+      jeff4.0                 NDL                  2025        2.492830E-01   0.000000E+00                      0.319594

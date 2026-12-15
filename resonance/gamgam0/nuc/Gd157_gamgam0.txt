@@ -1,7 +1,7 @@
 # header: 
 #   title: Gd157 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 64
 #   A: 157
@@ -12,21 +12,22 @@
 #   selected value [eV]:  9.700000E-02
 #   selected value uncertainty [eV]:  1.000000E-02
 #   selected value source: RIPL-3
-#   number of values: 12
-#   average value [b]:  1.034201E-01
-#   relative standard deviation [%]:      9.462226
+#   number of values: 13
+#   average value [b]:  1.030570E-01
+#   relative standard deviation [%]:      9.204313
 #   quantity: 
 #     type: Compilation
-#     average value:  9.966666E-02
-#     relative standard deviation [%]:      3.783846
+#     average value:  9.942500E-02
+#     relative standard deviation [%]:      3.311740
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        9.700000E-02   2.200000E-02            97I       1.000000
-      RIPL-3                  Compilation          2009        9.700000E-02   1.000000E-02            97I       1.000000
-      Mughabghab-2018         Compilation          2018        1.050000E-01   3.000000E-03                      1.082474
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        9.700000E-02   2.200000E-02            97I       1.000000       56      
+      RIPL-3                  Compilation          2009        9.700000E-02   1.000000E-02            97I       1.000000               
+      Mughabghab-2018         Compilation          2018        1.050000E-01   3.000000E-03                      1.082474               
+      Krticka                 Compilation          2026        9.870000E-02   2.800000E-03           ID=1       1.017526       17      
 #   quantity: 
 #     type: EXFOR
 #     average value:  1.041400E-01

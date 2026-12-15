@@ -1,7 +1,7 @@
 # header: 
 #   title: Hf176 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 72
 #   A: 176
@@ -12,20 +12,21 @@
 #   selected value [eV]:  6.000000E-02
 #   selected value uncertainty [eV]:  1.000000E-02
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  5.675122E+00
-#   relative standard deviation [%]:    261.904602
+#   number of values: 9
+#   average value [b]:  5.051219E+00
+#   relative standard deviation [%]:    279.616150
 #   quantity: 
 #     type: Compilation
 #     average value:  6.000000E-02
-#     relative standard deviation [%]:      0.000000
+#     relative standard deviation [%]:      0.000004
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        6.000000E-02   1.000000E-02            97I       1.000000
-      RIPL-3                  Compilation          2009        6.000000E-02   1.000000E-02            97I       1.000000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        6.000000E-02   1.000000E-02            97I       1.000000       39      
+      RIPL-3                  Compilation          2009        6.000000E-02   1.000000E-02            97I       1.000000               
+      Krticka                 Compilation          2026        6.000000E-02   5.000000E-03           ID=1       1.000000        1      
 #   quantity: 
 #     type: EXFOR
 #     average value:  4.500000E+01

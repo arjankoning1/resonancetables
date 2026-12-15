@@ -1,7 +1,7 @@
 # header: 
 #   title: Pu236 D0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 94
 #   A: 236
@@ -9,12 +9,22 @@
 # reaction: 
 #   type: D0
 #   parameters: 
-#   selected value [eV]:  5.000000E+00
-#   selected value uncertainty [eV]:  0.000000E+00
-#   selected value source: E.F.Gromova
-#   number of values: 6
-#   average value [b]:  8.238458E+00
-#   relative standard deviation [%]:     30.304161
+#   selected value [eV]:  3.143000E+00
+#   selected value uncertainty [eV]:  3.045000E+00
+#   selected value source: Krticka
+#   number of values: 7
+#   average value [b]:  7.510536E+00
+#   relative standard deviation [%]:     38.868206
+#   quantity: 
+#     type: Compilation
+#     average value:  3.143000E+00
+#     relative standard deviation [%]:      0.000000
+#   datablock: 
+#     columns: 9
+#     entries: 1
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Krticka                 Compilation          2026        3.143000E+00   3.045000E+00           ID=2       1.000000        3      
 #   quantity: 
 #     type: EXFOR
 #     average value:  5.000000E+00
@@ -24,7 +34,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio          E-min          E-max       Momentum L       Spin J         Parity
 ##      []             []             []             []            [eV]           [eV]            []             []            [MeV]          [MeV]           []             []             []
-      E.F.Gromova             EXFOR                1990        5.000000E+00   0.000000E+00      41064-009       1.000000   1.000000E-07   4.650000E-02       0.0                                   
+      E.F.Gromova             EXFOR                1990        5.000000E+00   0.000000E+00      41064-009       1.590837   1.000000E-07   4.650000E-02       0.0                                   
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  8.886151E+00
@@ -34,8 +44,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      cendl3.2                NDL                  2019        9.999990E+00   0.000000E+00                      1.999998
-      jendl5.0                NDL                  2021        9.999990E+00   0.000000E+00                      1.999998
-      endfb8.1                NDL                  2024        9.999990E+00   0.000000E+00                      1.999998
-      tendl.2025              NDL                  2025        4.430790E+00   0.000000E+00                      0.886158
-      jeff4.0                 NDL                  2025        9.999990E+00   0.000000E+00                      1.999998
+      cendl3.2                NDL                  2019        9.999990E+00   0.000000E+00                      3.181671
+      jendl5.0                NDL                  2021        9.999990E+00   0.000000E+00                      3.181671
+      endfb8.1                NDL                  2024        9.999990E+00   0.000000E+00                      3.181671
+      tendl.2025              NDL                  2025        4.430790E+00   0.000000E+00                      1.409733
+      jeff4.0                 NDL                  2025        9.999990E+00   0.000000E+00                      3.181671

@@ -1,7 +1,7 @@
 # header: 
 #   title: Xe132 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 54
 #   A: 132
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: S0
 #   parameters: 
-#   selected value [*e-4]:  3.100000E-01
+#   selected value [*e-4]:  3.600000E-01
 #   selected value uncertainty [*e-4]:  1.600000E-01
-#   selected value source: RIPL-2
-#   number of values: 6
-#   average value [b]:  1.270798E+00
-#   relative standard deviation [%]:     45.768475
+#   selected value source: Krticka
+#   number of values: 7
+#   average value [b]:  1.140684E+00
+#   relative standard deviation [%]:     54.855721
 #   quantity: 
 #     type: Compilation
-#     average value:  3.100000E-01
-#     relative standard deviation [%]:      0.000000
+#     average value:  3.350000E-01
+#     relative standard deviation [%]:      7.462688
 #   datablock: 
-#     columns: 8
-#     entries: 1
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        3.100000E-01   1.600000E-01            79R       1.000000
+#     columns: 9
+#     entries: 2
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        3.100000E-01   1.600000E-01            79R       0.861111        5      
+      Krticka                 Compilation          2026        3.600000E-01   1.600000E-01    Recommended       1.000000        5      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  1.462957E+00
@@ -34,8 +35,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      cendl3.2                NDL                  2019        1.186740E+00   0.000000E+00                      3.828194
-      jendl5.0                NDL                  2021        1.186740E+00   0.000000E+00                      3.828194
-      endfb8.1                NDL                  2024        9.799460E-01   0.000000E+00                      3.161116
-      tendl.2025              NDL                  2025        1.980680E+00   0.000000E+00                      6.389290
-      jeff4.0                 NDL                  2025        1.980680E+00   0.000000E+00                      6.389290
+      cendl3.2                NDL                  2019        1.186740E+00   0.000000E+00                      3.296500
+      jendl5.0                NDL                  2021        1.186740E+00   0.000000E+00                      3.296500
+      endfb8.1                NDL                  2024        9.799460E-01   0.000000E+00                      2.722072
+      tendl.2025              NDL                  2025        1.980680E+00   0.000000E+00                      5.501889
+      jeff4.0                 NDL                  2025        1.980680E+00   0.000000E+00                      5.501889

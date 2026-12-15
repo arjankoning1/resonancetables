@@ -1,7 +1,7 @@
 # header: 
 #   title: Ca043 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 20
 #   A: 43
@@ -9,12 +9,22 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  5.000000E-01
-#   selected value uncertainty [eV]:  0.000000E+00
-#   selected value source: A.R.De L.Musgrove
-#   number of values: 5
-#   average value [b]:  7.157460E-01
-#   relative standard deviation [%]:     15.830693
+#   selected value [eV]:  8.200000E-01
+#   selected value uncertainty [eV]:  1.200000E-01
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  7.331217E-01
+#   relative standard deviation [%]:     15.071394
+#   quantity: 
+#     type: Compilation
+#     average value:  8.200000E-01
+#     relative standard deviation [%]:      0.000000
+#   datablock: 
+#     columns: 9
+#     entries: 1
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Krticka                 Compilation          2026        8.200000E-01   1.200000E-01           ID=2       1.000000        2      
 #   quantity: 
 #     type: EXFOR
 #     average value:  5.000000E-01
@@ -24,7 +34,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      A.R.De L.Musgrove       EXFOR                1977        5.000000E-01   0.000000E+00      30356-007       1.000000
+      A.R.De L.Musgrove       EXFOR                1977        5.000000E-01   0.000000E+00      30356-007       0.609756
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  7.696825E-01
@@ -34,7 +44,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        7.066670E-01   0.000000E+00                      1.413334
-      endfb8.1                NDL                  2024        8.125000E-01   0.000000E+00                      1.625000
-      tendl.2025              NDL                  2025        7.807390E-01   0.000000E+00                      1.561478
-      jeff4.0                 NDL                  2025        7.788240E-01   0.000000E+00                      1.557648
+      jendl5.0                NDL                  2021        7.066670E-01   0.000000E+00                      0.861789
+      endfb8.1                NDL                  2024        8.125000E-01   0.000000E+00                      0.990854
+      tendl.2025              NDL                  2025        7.807390E-01   0.000000E+00                      0.952121
+      jeff4.0                 NDL                  2025        7.788240E-01   0.000000E+00                      0.949785

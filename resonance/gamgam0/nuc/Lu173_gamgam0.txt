@@ -1,7 +1,7 @@
 # header: 
 #   title: Lu173 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 71
 #   A: 173
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: gamgam0
 #   parameters: 
-#   selected value [eV]:  7.400000E-02
-#   selected value uncertainty [eV]:  6.000000E-02
-#   selected value source: Mughabghab-2018
-#   number of values: 5
-#   average value [b]:  7.338518E-02
-#   relative standard deviation [%]:      0.512565
+#   selected value [eV]:  7.310000E-02
+#   selected value uncertainty [eV]:  2.100000E-03
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  7.333765E-02
+#   relative standard deviation [%]:      0.490123
 #   quantity: 
 #     type: Compilation
-#     average value:  7.400000E-02
-#     relative standard deviation [%]:      0.000000
+#     average value:  7.355000E-02
+#     relative standard deviation [%]:      0.611829
 #   datablock: 
-#     columns: 8
-#     entries: 1
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      Mughabghab-2018         Compilation          2018        7.400000E-02   6.000000E-02                      1.000000
+#     columns: 9
+#     entries: 2
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Mughabghab-2018         Compilation          2018        7.400000E-02   6.000000E-02                      1.012312               
+      Krticka                 Compilation          2026        7.310000E-02   2.100000E-03           ID=1       1.000000       93      
 #   quantity: 
 #     type: EXFOR
 #     average value:  7.300000E-02
@@ -34,7 +35,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      A.Ebran                 EXFOR                2019        7.300000E-02   1.500000E-02      14410-003       0.986486
+      A.Ebran                 EXFOR                2019        7.300000E-02   1.500000E-02      14410-003       0.998632
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  7.330862E-02
@@ -44,6 +45,6 @@
 #     entries: 3
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        7.297850E-02   0.000000E+00                      0.986196
-      tendl.2025              NDL                  2025        7.347370E-02   0.000000E+00                      0.992888
-      jeff4.0                 NDL                  2025        7.347370E-02   0.000000E+00                      0.992888
+      jendl5.0                NDL                  2021        7.297850E-02   0.000000E+00                      0.998338
+      tendl.2025              NDL                  2025        7.347370E-02   0.000000E+00                      1.005112
+      jeff4.0                 NDL                  2025        7.347370E-02   0.000000E+00                      1.005112

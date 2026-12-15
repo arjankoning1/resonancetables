@@ -1,7 +1,7 @@
 # header: 
 #   title: Tm170 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 69
 #   A: 170
@@ -12,20 +12,21 @@
 #   selected value [eV]:  1.220000E-01
 #   selected value uncertainty [eV]:  2.000000E-02
 #   selected value source: RIPL-3
-#   number of values: 6
-#   average value [b]:  1.174108E-01
-#   relative standard deviation [%]:      9.004386
+#   number of values: 7
+#   average value [b]:  1.180664E-01
+#   relative standard deviation [%]:      8.400988
 #   quantity: 
 #     type: Compilation
 #     average value:  1.220000E-01
-#     relative standard deviation [%]:      0.000000
+#     relative standard deviation [%]:      0.000004
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        1.220000E-01   2.000000E-02            97I       1.000000
-      RIPL-3                  Compilation          2009        1.220000E-01   2.000000E-02            97I       1.000000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        1.220000E-01   2.000000E-02            97I       1.000000       13      
+      RIPL-3                  Compilation          2009        1.220000E-01   2.000000E-02            97I       1.000000               
+      Krticka                 Compilation          2026        1.220000E-01   7.300000E-03           ID=1       1.000000        5      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  1.151163E-01

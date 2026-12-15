@@ -1,7 +1,7 @@
 # header: 
 #   title: Rh103 D1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 45
 #   A: 103
@@ -12,20 +12,21 @@
 #   selected value [eV]:  1.300000E+01
 #   selected value uncertainty [eV]:  1.500000E+00
 #   selected value source: RIPL-3
-#   number of values: 5
-#   average value [b]:  2.327526E+01
-#   relative standard deviation [%]:     37.605927
+#   number of values: 6
+#   average value [b]:  2.254438E+01
+#   relative standard deviation [%]:     36.176060
 #   quantity: 
 #     type: Compilation
-#     average value:  1.370000E+01
-#     relative standard deviation [%]:      5.109488
+#     average value:  1.543000E+01
+#     relative standard deviation [%]:     16.282969
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-3                  Compilation          2009        1.300000E+01   1.500000E+00            04I       1.000000
-      Mughabghab-2018         Compilation          2018        1.440000E+01   6.000000E-01                      1.107692
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-3                  Compilation          2009        1.300000E+01   1.500000E+00            04I       1.000000               
+      Mughabghab-2018         Compilation          2018        1.440000E+01   6.000000E-01                      1.107692               
+      Krticka                 Compilation          2026        1.889000E+01   7.249000E+00           ID=1       1.453077       84      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.965877E+01

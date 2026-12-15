@@ -1,7 +1,7 @@
 # header: 
 #   title: Ta182 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 73
 #   A: 182
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: S0
 #   parameters: 
-#   selected value [*e-4]:  1.000000E+00
-#   selected value uncertainty [*e-4]:  5.000000E-01
-#   selected value source: RIPL-2
-#   number of values: 5
-#   average value [b]:  1.977220E+00
-#   relative standard deviation [%]:     29.090359
+#   selected value [*e-4]:  1.270000E+00
+#   selected value uncertainty [*e-4]:  5.100000E-01
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  1.859350E+00
+#   relative standard deviation [%]:     31.597256
 #   quantity: 
 #     type: Compilation
-#     average value:  1.000000E+00
-#     relative standard deviation [%]:      0.000000
+#     average value:  1.135000E+00
+#     relative standard deviation [%]:     11.894273
 #   datablock: 
-#     columns: 8
-#     entries: 1
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        1.000000E+00   5.000000E-01            97I       1.000000
+#     columns: 9
+#     entries: 2
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        1.000000E+00   5.000000E-01            97I       0.787402        9      
+      Krticka                 Compilation          2026        1.270000E+00   5.100000E-01    Recommended       1.000000        6      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.221525E+00
@@ -34,7 +35,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      jendl5.0                NDL                  2021        1.987780E+00   0.000000E+00                      1.987780
-      endfb8.1                NDL                  2024        1.791100E+00   0.000000E+00                      1.791100
-      tendl.2025              NDL                  2025        2.553610E+00   0.000000E+00                      2.553610
-      jeff4.0                 NDL                  2025        2.553610E+00   0.000000E+00                      2.553610
+      jendl5.0                NDL                  2021        1.987780E+00   0.000000E+00                      1.565181
+      endfb8.1                NDL                  2024        1.791100E+00   0.000000E+00                      1.410315
+      tendl.2025              NDL                  2025        2.553610E+00   0.000000E+00                      2.010717
+      jeff4.0                 NDL                  2025        2.553610E+00   0.000000E+00                      2.010717

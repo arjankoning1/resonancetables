@@ -1,7 +1,7 @@
 # header: 
 #   title: Sm151 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 62
 #   A: 151
@@ -12,21 +12,22 @@
 #   selected value [eV]:  9.500001E-02
 #   selected value uncertainty [eV]:  5.000000E-03
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  9.783645E-02
-#   relative standard deviation [%]:      3.565790
+#   number of values: 9
+#   average value [b]:  9.769907E-02
+#   relative standard deviation [%]:      3.389999
 #   quantity: 
 #     type: Compilation
-#     average value:  9.720001E-02
-#     relative standard deviation [%]:      3.200891
+#     average value:  9.705000E-02
+#     relative standard deviation [%]:      2.789214
 #   datablock: 
-#     columns: 8
-#     entries: 3
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        9.500001E-02   4.000000E-03            97I       1.000000
-      RIPL-3                  Compilation          2009        9.500001E-02   5.000000E-03            04I       1.000000
-      Mughabghab-2018         Compilation          2018        1.016000E-01   2.800000E-03                      1.069474
+#     columns: 9
+#     entries: 4
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        9.500001E-02   4.000000E-03            97I       1.000000       62      
+      RIPL-3                  Compilation          2009        9.500001E-02   5.000000E-03            04I       1.000000               
+      Mughabghab-2018         Compilation          2018        1.016000E-01   2.800000E-03                      1.069474               
+      Krticka                 Compilation          2026        9.660000E-02   3.000000E-03           ID=1       1.016842       13      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  9.821831E-02

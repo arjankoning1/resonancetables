@@ -1,7 +1,7 @@
 # header: 
 #   title: Ca042 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 20
 #   A: 42
@@ -9,23 +9,24 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  4.500000E-01
-#   selected value uncertainty [eV]:  1.500000E-01
-#   selected value source: RIPL-2
-#   number of values: 7
-#   average value [b]:  4.766326E-01
-#   relative standard deviation [%]:     11.584529
+#   selected value [eV]:  4.300000E-01
+#   selected value uncertainty [eV]:  1.200000E-01
+#   selected value source: Krticka
+#   number of values: 8
+#   average value [b]:  4.708035E-01
+#   relative standard deviation [%]:     11.449119
 #   quantity: 
 #     type: Compilation
-#     average value:  4.800000E-01
-#     relative standard deviation [%]:      6.249997
+#     average value:  4.633334E-01
+#     relative standard deviation [%]:      7.336716
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        4.500000E-01   1.500000E-01            81M       1.000000
-      Mughabghab-2018         Compilation          2018        5.100000E-01   1.900000E-01                      1.133333
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        4.500000E-01   1.500000E-01            81M       1.046512       27      
+      Mughabghab-2018         Compilation          2018        5.100000E-01   1.900000E-01                      1.186046               
+      Krticka                 Compilation          2026        4.300000E-01   1.200000E-01           ID=1       1.000000        2      
 #   quantity: 
 #     type: EXFOR
 #     average value:  4.500000E-01
@@ -35,7 +36,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      A.R.De L.Musgrove       EXFOR                1977        4.500000E-01   1.500000E-01      30356-004       1.000000
+      A.R.De L.Musgrove       EXFOR                1977        4.500000E-01   1.500000E-01      30356-004       1.046512
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  4.816070E-01
@@ -45,7 +46,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        4.132140E-01   0.000000E+00                      0.918253
-      endfb8.1                NDL                  2024        4.132140E-01   0.000000E+00                      0.918253
-      tendl.2025              NDL                  2025        5.500000E-01   0.000000E+00                      1.222222
-      jeff4.0                 NDL                  2025        5.500000E-01   0.000000E+00                      1.222222
+      jendl5.0                NDL                  2021        4.132140E-01   0.000000E+00                      0.960963
+      endfb8.1                NDL                  2024        4.132140E-01   0.000000E+00                      0.960963
+      tendl.2025              NDL                  2025        5.500000E-01   0.000000E+00                      1.279070
+      jeff4.0                 NDL                  2025        5.500000E-01   0.000000E+00                      1.279070

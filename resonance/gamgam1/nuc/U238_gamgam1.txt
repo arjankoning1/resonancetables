@@ -1,7 +1,7 @@
 # header: 
 #   title: U238 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 92
 #   A: 238
@@ -9,22 +9,23 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  1.720000E-02
-#   selected value uncertainty [eV]:  4.000000E-04
-#   selected value source: Mughabghab-2018
-#   number of values: 10
-#   average value [b]:  2.840128E-02
-#   relative standard deviation [%]:     35.064129
+#   selected value [eV]:  2.570000E-02
+#   selected value uncertainty [eV]:  5.100000E-04
+#   selected value source: Krticka
+#   number of values: 11
+#   average value [b]:  2.815571E-02
+#   relative standard deviation [%]:     33.836529
 #   quantity: 
 #     type: Compilation
-#     average value:  1.720000E-02
-#     relative standard deviation [%]:      0.000000
+#     average value:  2.145000E-02
+#     relative standard deviation [%]:     19.813517
 #   datablock: 
-#     columns: 8
-#     entries: 1
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      Mughabghab-2018         Compilation          2018        1.720000E-02   4.000000E-04                      1.000000
+#     columns: 9
+#     entries: 2
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Mughabghab-2018         Compilation          2018        1.720000E-02   4.000000E-04                      0.669261               
+      Krticka                 Compilation          2026        2.570000E-02   5.100000E-04           ID=1       1.000000        1      
 #   quantity: 
 #     type: EXFOR
 #     average value:  3.685000E-02
@@ -34,10 +35,10 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      N.W.Glass               EXFOR                1968        1.910000E-02   6.000000E-04      12471-005       1.110465
-      T.Y.Byoun               EXFOR                1973        3.700000E-02   0.000000E+00      10577-038       2.151163
-      T.Y.Byoun               EXFOR                1973        4.380000E-02   0.000000E+00      10577-038       2.546512
-      T.Y.Byoun               EXFOR                1973        4.750000E-02   0.000000E+00      10577-038       2.761628
+      N.W.Glass               EXFOR                1968        1.910000E-02   6.000000E-04      12471-005       0.743191
+      T.Y.Byoun               EXFOR                1973        3.700000E-02   0.000000E+00      10577-038       1.439689
+      T.Y.Byoun               EXFOR                1973        4.380000E-02   0.000000E+00      10577-038       1.704280
+      T.Y.Byoun               EXFOR                1973        4.750000E-02   0.000000E+00      10577-038       1.848249
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.388256E-02
@@ -47,8 +48,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      cendl3.2                NDL                  2019        2.325550E-02   0.000000E+00                      1.352064
-      jendl5.0                NDL                  2021        2.486040E-02   0.000000E+00                      1.445372
-      endfb8.1                NDL                  2024        2.392540E-02   0.000000E+00                      1.391012
-      tendl.2025              NDL                  2025        2.414650E-02   0.000000E+00                      1.403866
-      jeff4.0                 NDL                  2025        2.322500E-02   0.000000E+00                      1.350291
+      cendl3.2                NDL                  2019        2.325550E-02   0.000000E+00                      0.904883
+      jendl5.0                NDL                  2021        2.486040E-02   0.000000E+00                      0.967331
+      endfb8.1                NDL                  2024        2.392540E-02   0.000000E+00                      0.930949
+      tendl.2025              NDL                  2025        2.414650E-02   0.000000E+00                      0.939553
+      jeff4.0                 NDL                  2025        2.322500E-02   0.000000E+00                      0.903697

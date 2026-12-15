@@ -1,7 +1,7 @@
 # header: 
 #   title: Ni060 D1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 28
 #   A: 60
@@ -12,20 +12,21 @@
 #   selected value [eV]:  3.850000E+03
 #   selected value uncertainty [eV]:  3.100000E+02
 #   selected value source: RIPL-3
-#   number of values: 8
-#   average value [b]:  3.588329E+03
-#   relative standard deviation [%]:     17.988754
+#   number of values: 9
+#   average value [b]:  3.805292E+03
+#   relative standard deviation [%]:     22.712181
 #   quantity: 
 #     type: Compilation
-#     average value:  4.155000E+03
-#     relative standard deviation [%]:      7.340554
+#     average value:  4.617000E+03
+#     relative standard deviation [%]:     15.144405
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-2                  Compilation          2000        4.460000E+03   4.100000E+02            94B       1.158442
-      RIPL-3                  Compilation          2009        3.850000E+03   3.100000E+02            08L       1.000000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-2                  Compilation          2000        4.460000E+03   4.100000E+02            94B       1.158442       58      
+      RIPL-3                  Compilation          2009        3.850000E+03   3.100000E+02            08L       1.000000               
+      Krticka                 Compilation          2026        5.541000E+03   1.243000E+03           ID=1       1.439221       51      
 #   quantity: 
 #     type: EXFOR
 #     average value:  4.460000E+03

@@ -1,7 +1,7 @@
 # header: 
 #   title: Te130 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 52
 #   A: 130
@@ -9,23 +9,24 @@
 # reaction: 
 #   type: S0
 #   parameters: 
-#   selected value [*e-4]:  2.000000E-01
-#   selected value uncertainty [*e-4]:  1.000000E-01
-#   selected value source: RIPL-2
-#   number of values: 7
-#   average value [b]:  2.978303E-01
-#   relative standard deviation [%]:     95.969673
+#   selected value [*e-4]:  7.700000E-02
+#   selected value uncertainty [*e-4]:  4.900000E-02
+#   selected value source: Krticka
+#   number of values: 8
+#   average value [b]:  2.702265E-01
+#   relative standard deviation [%]:    102.566437
 #   quantity: 
 #     type: Compilation
-#     average value:  1.800000E-01
-#     relative standard deviation [%]:     11.111112
+#     average value:  1.456667E-01
+#     relative standard deviation [%]:     35.167389
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        2.000000E-01   1.000000E-01            96I       1.000000
-      Mughabghab-2018         Compilation          2018        1.600000E-01   5.000000E-02                      0.800000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        2.000000E-01   1.000000E-01            96I       2.597403       22      
+      Mughabghab-2018         Compilation          2018        1.600000E-01   5.000000E-02                      2.077922               
+      Krticka                 Compilation          2026        7.700000E-02   4.900000E-02    Recommended       1.000000        2      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  3.449624E-01
@@ -35,8 +36,8 @@
 #     entries: 5
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      cendl3.2                NDL                  2019        6.782200E-02   0.000000E+00                      0.339110
-      jendl5.0                NDL                  2021        1.006300E-01   0.000000E+00                      0.503150
-      endfb8.1                NDL                  2024        6.782200E-02   0.000000E+00                      0.339110
-      tendl.2025              NDL                  2025        7.442690E-01   0.000000E+00                      3.721345
-      jeff4.0                 NDL                  2025        7.442690E-01   0.000000E+00                      3.721345
+      cendl3.2                NDL                  2019        6.782200E-02   0.000000E+00                      0.880805
+      jendl5.0                NDL                  2021        1.006300E-01   0.000000E+00                      1.306883
+      endfb8.1                NDL                  2024        6.782200E-02   0.000000E+00                      0.880805
+      tendl.2025              NDL                  2025        7.442690E-01   0.000000E+00                      9.665832
+      jeff4.0                 NDL                  2025        7.442690E-01   0.000000E+00                      9.665832

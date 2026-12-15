@@ -1,7 +1,7 @@
 # header: 
 #   title: Ni059 S0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 28
 #   A: 59
@@ -12,20 +12,21 @@
 #   selected value [*e-4]:  3.600000E+00
 #   selected value uncertainty [*e-4]:  1.100000E+00
 #   selected value source: RIPL-3
-#   number of values: 6
-#   average value [b]:  4.194555E+00
-#   relative standard deviation [%]:     55.976585
+#   number of values: 7
+#   average value [b]:  4.095333E+00
+#   relative standard deviation [%]:     53.410587
 #   quantity: 
 #     type: Compilation
-#     average value:  3.900000E+00
-#     relative standard deviation [%]:      7.692307
+#     average value:  3.766666E+00
+#     relative standard deviation [%]:      8.206740
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []           [*e-4]         [*e-4]           []             []
-      RIPL-2                  Compilation          2000        4.200000E+00   1.100000E+00            96I       1.166667
-      RIPL-3                  Compilation          2009        3.600000E+00   1.100000E+00            96I       1.000000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []           [*e-4]         [*e-4]           []             []             []
+      RIPL-2                  Compilation          2000        4.200000E+00   1.100000E+00            96I       1.166667        7      
+      RIPL-3                  Compilation          2009        3.600000E+00   1.100000E+00            96I       1.000000               
+      Krticka                 Compilation          2026        3.500000E+00   1.600000E+00    Recommended       0.972222        5      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  4.341832E+00

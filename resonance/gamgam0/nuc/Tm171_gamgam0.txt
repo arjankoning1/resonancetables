@@ -1,7 +1,7 @@
 # header: 
 #   title: Tm171 gamgam0 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 69
 #   A: 171
@@ -9,12 +9,22 @@
 # reaction: 
 #   type: gamgam0
 #   parameters: 
-#   selected value [eV]:  8.000000E-02
-#   selected value uncertainty [eV]:  9.000000E-03
-#   selected value source: C.Guerrero
-#   number of values: 5
-#   average value [b]:  3.421343E-01
-#   relative standard deviation [%]:     93.684326
+#   selected value [eV]:  8.620000E-02
+#   selected value uncertainty [eV]:  6.800000E-03
+#   selected value source: Krticka
+#   number of values: 6
+#   average value [b]:  2.994786E-01
+#   relative standard deviation [%]:    102.762878
+#   quantity: 
+#     type: Compilation
+#     average value:  8.620000E-02
+#     relative standard deviation [%]:      0.000000
+#   datablock: 
+#     columns: 9
+#     entries: 1
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Krticka                 Compilation          2026        8.620000E-02   6.800000E-03           ID=1       1.000000        6      
 #   quantity: 
 #     type: EXFOR
 #     average value:  8.000000E-02
@@ -24,7 +34,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      C.Guerrero              EXFOR                2020        8.000000E-02   9.000000E-03      23460-004       1.000000
+      C.Guerrero              EXFOR                2020        8.000000E-02   9.000000E-03      23460-004       0.928074
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  4.076679E-01
@@ -34,7 +44,7 @@
 #     entries: 4
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      jendl5.0                NDL                  2021        8.182140E-02   0.000000E+00                      1.022768
-      endfb8.1                NDL                  2024        7.945810E-02   0.000000E+00                      0.993226
-      tendl.2025              NDL                  2025        7.346960E-01   0.000000E+00                      9.183700
-      jeff4.0                 NDL                  2025        7.346960E-01   0.000000E+00                      9.183700
+      jendl5.0                NDL                  2021        8.182140E-02   0.000000E+00                      0.949204
+      endfb8.1                NDL                  2024        7.945810E-02   0.000000E+00                      0.921788
+      tendl.2025              NDL                  2025        7.346960E-01   0.000000E+00                      8.523155
+      jeff4.0                 NDL                  2025        7.346960E-01   0.000000E+00                      8.523155

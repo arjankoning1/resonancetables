@@ -1,7 +1,7 @@
 # header: 
 #   title: Sr086 gamgam1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 38
 #   A: 86
@@ -9,12 +9,22 @@
 # reaction: 
 #   type: gamgam1
 #   parameters: 
-#   selected value [eV]:  1.300000E-01
-#   selected value uncertainty [eV]:  4.500000E-02
-#   selected value source: G.C.Hicks
-#   number of values: 2
-#   average value [b]:  1.905475E-01
-#   relative standard deviation [%]:     31.775541
+#   selected value [eV]:  2.790000E-01
+#   selected value uncertainty [eV]:  4.700000E-02
+#   selected value source: Krticka
+#   number of values: 3
+#   average value [b]:  2.200317E-01
+#   relative standard deviation [%]:     29.392714
+#   quantity: 
+#     type: Compilation
+#     average value:  2.790000E-01
+#     relative standard deviation [%]:      0.000000
+#   datablock: 
+#     columns: 9
+#     entries: 1
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      Krticka                 Compilation          2026        2.790000E-01   4.700000E-02           ID=5       1.000000        6      
 #   quantity: 
 #     type: EXFOR
 #     average value:  1.300000E-01
@@ -24,7 +34,7 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      G.C.Hicks               EXFOR                1982        1.300000E-01   4.500000E-02      30487-004       1.000000
+      G.C.Hicks               EXFOR                1982        1.300000E-01   4.500000E-02      30487-004       0.465950
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  2.510950E-01
@@ -34,4 +44,4 @@
 #     entries: 1
 ##    Author                         Type           Year           Value         dValue        Reference        Ratio
 ##      []             []             []             []            [eV]           [eV]            []             []
-      endfb8.1                NDL                  2024        2.510950E-01   0.000000E+00                      1.931500
+      endfb8.1                NDL                  2024        2.510950E-01   0.000000E+00                      0.899982

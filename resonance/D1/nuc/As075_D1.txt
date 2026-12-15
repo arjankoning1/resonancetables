@@ -1,7 +1,7 @@
 # header: 
 #   title: As075 D1 resonance data
 #   source: Resonancetables
-#   date: 2026-11-29
+#   date: 2026-12-15
 # target: 
 #   Z: 33
 #   A: 75
@@ -12,20 +12,21 @@
 #   selected value [eV]:  5.000000E+01
 #   selected value uncertainty [eV]:  6.000000E+00
 #   selected value source: RIPL-3
-#   number of values: 7
-#   average value [b]:  1.078391E+03
-#   relative standard deviation [%]:    108.151634
+#   number of values: 8
+#   average value [b]:  9.490870E+02
+#   relative standard deviation [%]:    120.468666
 #   quantity: 
 #     type: Compilation
-#     average value:  4.830000E+01
-#     relative standard deviation [%]:      3.519670
+#     average value:  4.685333E+01
+#     relative standard deviation [%]:      5.276718
 #   datablock: 
-#     columns: 8
-#     entries: 2
-##    Author                         Type           Year           Value         dValue        Reference        Ratio
-##      []             []             []             []            [eV]           [eV]            []             []
-      RIPL-3                  Compilation          2009        5.000000E+01   6.000000E+00            07I       1.000000
-      Mughabghab-2018         Compilation          2018        4.660000E+01   2.600000E+00                      0.932000
+#     columns: 9
+#     entries: 3
+##    Author                         Type           Year           Value         dValue        Reference        Ratio       #Resonances
+##      []             []             []             []            [eV]           [eV]            []             []             []
+      RIPL-3                  Compilation          2009        5.000000E+01   6.000000E+00            07I       1.000000               
+      Mughabghab-2018         Compilation          2018        4.660000E+01   2.600000E+00                      0.932000               
+      Krticka                 Compilation          2026        4.396000E+01   1.903000E+01           ID=1       0.879200       75      
 #   quantity: 
 #     type: Nuclear data library
 #     average value:  1.490427E+03

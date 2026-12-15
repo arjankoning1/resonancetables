@@ -20,7 +20,9 @@ subroutine machine
   character(len=1024) :: code_dir
   character(len=1024) :: base_dir
   character(len=1024) :: resonancetables_dir
+  character(len=32)   :: krticka_setting
   integer             :: envstat
+  integer             :: krticka_status
   integer             :: i
   integer             :: n
   integer             :: year
@@ -77,6 +79,25 @@ subroutine machine
   thermalpath = 'thermal/'
   macspath = 'macs/'
   respath = 'resonance/'
+!
+! Set RESONANCETABLES_USE_KRTICKA=0 to exclude unpublished Krticka data
+! from both the compilation tables and the selected recommendations.
+!
+  call get_environment_variable('RESONANCETABLES_USE_KRTICKA', krticka_setting, status=krticka_status)
+  if (krticka_status == 0) then
+    select case (trim(adjustl(krticka_setting)))
+    case ('0', 'false', 'FALSE', 'no', 'NO', 'off', 'OFF')
+      use_krticka = .false.
+    case ('1', 'true', 'TRUE', 'yes', 'YES', 'on', 'ON')
+      use_krticka = .true.
+    case default
+      write(*, '(a)') 'Invalid RESONANCETABLES_USE_KRTICKA value; use 0 or 1.'
+      error stop 78
+    end select
+  else if (krticka_status /= 1) then
+    write(*, '(a)') 'Unable to read RESONANCETABLES_USE_KRTICKA.'
+    error stop 78
+  endif
 !
 ! Test accessibility of the internal RESONANCETABLES data files.
 !

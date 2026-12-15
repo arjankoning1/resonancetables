@@ -16,7 +16,7 @@ subroutine sumresonance(type)
 ! *** Declaration of local data
 !
   implicit none
-  integer, parameter :: Nsource=12
+  integer, parameter :: Nsource=13
   character(len=200) :: line
   character(len=200) :: fline(10000)
   character(len=132) :: resfile   ! nuclide file
@@ -64,6 +64,7 @@ subroutine sumresonance(type)
   msource(10) = 'jeff4.0'
   msource(11) = 'EXFOR'
   msource(12) = 'TARES'
+  msource(13) = 'Krticka'
   do isource = 1, Nsource
     sourcefile(isource)=trim(respath)//trim(react)//'/all/'//trim(msource(isource))//'_'//trim(react)//'.txt'
     ifile = 10 + isource

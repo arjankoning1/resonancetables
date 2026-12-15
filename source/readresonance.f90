@@ -30,6 +30,8 @@ subroutine readresonance(Z, A, Liso, type)
   character(len=132) :: Nrfile
   character(len=132) :: resfile    ! resfile
   character(len=2000):: line       ! input line
+  character(len=2)   :: mk_element
+  character(len=3)   :: mk_name(6)
   logical            :: lexist
   integer            :: year       ! year
   integer            :: Z          ! charge number
@@ -46,6 +48,8 @@ subroutine readresonance(Z, A, Liso, type)
   integer            :: Liso       ! target isomer
   integer            :: type       ! reaction type
   integer            :: istat      ! error code
+  integer            :: mk_nr, mk_id, mk_flag, mk_pi
+  real(sgl)          :: mk_J, mk_Emax, mk_width, mk_dwidth
   real(sgl)          :: xs        
   real(sgl)          :: dxs        
   real(sgl)          :: CE        
@@ -285,6 +289,60 @@ subroutine readresonance(Z, A, Liso, type)
     endif
   enddo
   close (2)
+!
+! Milan Krticka recommended resonance parameters (ground-state targets)
+! D in eV, S in 10**(-4), and average gamma widths in eV.
+!
+  if (use_krticka .and. type >= 1 .and. type <= 6 .and. Liso == 0) then
+    mk_name = [character(len=3) :: 'd0', 's0', 'gg0', 'd1', 's1', 'gg1']
+    resfile = trim(filespath)//trim(mk_name(type))//'_recommended.txt'
+    inquire (file = resfile, exist = lexist)
+    if (lexist) then
+      open (unit = 2, status = 'old', file = resfile)
+      do
+        read(2, '(a)', iostat = istat) line
+        if (istat == -1) exit
+        if (istat > 0) call read_error(resfile, istat)
+        if (line == '' .or. line(1:1) == '#') cycle
+        xs = 0.
+        dxs = 0.
+        mk_nr = 0
+        mk_id = 0
+        select case (type)
+        case (1) ! El Z A J pi Emax Nr D0 dD0 ID fS0
+          read(line, *, iostat = istat) mk_element, iz, ia, mk_J, mk_pi, mk_Emax, &
+            mk_nr, xs, dxs, mk_id, mk_flag
+        case (2) ! El Z A Emax Nr S0 dS0
+          read(line, *, iostat = istat) mk_element, iz, ia, mk_Emax, mk_nr, xs, dxs
+        case (3, 6) ! El Z A Nr Gg dGg width dwidth ID
+          read(line, *, iostat = istat) mk_element, iz, ia, mk_nr, xs, dxs, &
+            mk_width, mk_dwidth, mk_id
+        case (4) ! El Z A Emax Nr D1 dD1 ID fS1
+          read(line, *, iostat = istat) mk_element, iz, ia, mk_Emax, mk_nr, &
+            xs, dxs, mk_id, mk_flag
+        case (5) ! El Z A Emax S1 dS1 ID
+          read(line, *, iostat = istat) mk_element, iz, ia, mk_Emax, xs, dxs, mk_id
+        end select
+        if (istat /= 0) cycle ! column headings
+        if (iz /= Z .or. ia /= A) cycle
+        if (xs <= 0. .or. ieee_is_nan(xs)) exit
+        if (k >= numex) exit
+        k = k + 1
+        res_author(k) = 'Krticka'
+        res_type(k) = 'Compilation'
+        res_year(k) = 2026
+        res_ref(k) = 'Recommended'
+        if (type /= 2) write(res_ref(k), '("ID=",i0)') mk_id
+        res_xs(k) = xs
+        res_dxs(k) = dxs
+        res_av(k) = ''
+        if (type /= 5) write(res_Nrr(k), '(5x,i4)') mk_nr
+        res_exist = .true.
+        exit
+      enddo
+      close (2)
+    endif
+  endif
 !
 ! Kayzero database
 !

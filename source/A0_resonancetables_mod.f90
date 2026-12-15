@@ -39,6 +39,7 @@ module A0_resonancetables_mod
   character(len=132) :: macspath    ! directory containing MACS libraries
   character(len=132) :: respath     ! directory containing dresonance parametersata libraries
   character(len=132) :: resparpath  ! directory containing resonance parameters
+  logical            :: use_krticka = .true. ! include Krticka recommendations
 !
 ! thermalbaseinitial
 !

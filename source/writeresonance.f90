@@ -79,7 +79,7 @@ subroutine writeresonance(Z, A, Liso, type)
   call write_real(id2,'average value [b]',av_xs)
   call write_realF(id2,'relative standard deviation [%]',var_xs)
   if (Ncomp > 0) then
-    if (type == 1) then
+    if (type <= 4 .or. type == 6) then
       col(9) = '#Resonances'
       Ncol = 9
     endif
@@ -91,7 +91,7 @@ subroutine writeresonance(Z, A, Liso, type)
     do k = 1, Nres
       if (res_type(k) == 'Compilation') then
         F = res_xs(k) / res_xs_sel
-        if (type == 1) then
+        if (type <= 4 .or. type == 6) then
           write(1, '(a30,a15,6x,i4,5x,2es15.6,3x,a12,f15.6,a15)') res_author(k), res_type(k), res_year(k), res_xs(k), &
  &          res_dxs(k), trim(adjustl(res_ref(k))), F, res_Nrr(k)
         else

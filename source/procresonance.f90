@@ -197,8 +197,7 @@ subroutine procresonance(Z, A, Liso, type)
   endif
 !           
 ! Final dataset
-! Rule D0: RIPL-3 > RIPL-2 > Mughabghab 2018 > EXFOR
-! Rule S0, gamgam: RIPL-3 > RIPL-2 > Mughabghab 2018 > > EXFOR
+! Rule D0, S0, Gg0, D1, S1, Gg1: RIPL-3 > Krticka (when enabled) > RIPL-2 > Mughabghab 2018 > EXFOR
 ! Rule Ig, If: Mughabghab 2018 > Sukhoruchkin 2015 > Kayzero >  JUKO > EXFOR
 !       
   Nsel = 0
@@ -211,6 +210,14 @@ Loop1:  do
           exit Loop1
         endif
       enddo
+      if (use_krticka) then
+        do i = 1, N
+          if (res_author(i) == 'Krticka') then
+            Nsel = i
+            exit Loop1
+          endif
+        enddo
+      endif
       do i = 1, N
         if (res_author(i) == 'RIPL-2') then
           Nsel = i

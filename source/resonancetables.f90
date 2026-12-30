@@ -5,11 +5,11 @@ program resonancetables
 !
 !
 ! Author    : Arjan Koning
-! 2026-07-05: Current revision
+! 2026-12-30: Current revision
 !-----------------------------------------------------------------------------------------------------------------------------------
 !
 !   |-------------------------------------------------------|
-!   |                 RESONANCETABLES-2.23                  |
+!   |                 RESONANCETABLES-2.3                   |
 !   |                 Arjan Koning                          |
 !   |                                                       |
 !   | Email: A.Koning@@iaea.org                             |
